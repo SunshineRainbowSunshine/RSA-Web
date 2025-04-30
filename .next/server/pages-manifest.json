@@ -1,0 +1,11 @@
+{
+  "/": "pages/index.js",
+  "/_app": "pages/_app.js",
+  "/_document": "pages/_document.js",
+  "/about": "pages/about.js",
+  "/contact": "pages/contact.js",
+  "/platform": "pages/platform.js",
+  "/portal": "pages/portal.js",
+  "/pricing": "pages/pricing.js",
+  "/use-cases": "pages/use-cases.js"
+}
