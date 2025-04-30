@@ -1,6 +1,5 @@
 import React from "react";
 import Layout from "@/layouts/Layout";
-import Card from "@/components/Card";
 
 export default function UseCasesPage() {
   return (
