@@ -1,3 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+:root {
+  --rs-purple: #806699;
+  --rs-green:  #669980;
+  --rs-neon-green:  #04FB82;
+  --rs-neon-purple: #8204FB;
+  --rs-hl-alpha: .45;
+}
+
+@layer utilities {
+  .hl {
+    position: relative;
+    display: inline-block;
+    font-weight: 600;
+    line-height: 1.2;
+    padding-bottom: 0.1em;
+  }
+
+  .hl-green {
+    background-image: linear-gradient(
+      to top,
+      transparent 60%,
+      rgba(61, 255, 158, 0.45) 60%
+    );
+    background-size: 100% 6px;
+    background-position: 0 100%;
+    background-repeat: no-repeat;
+  }
+
+  .hl-purple {
+    background-image: linear-gradient(
+      to top,
+      transparent 60%,
+      rgba(176, 124, 255, 0.45) 60%
+    );
+    background-size: 100% 6px;
+    background-position: 0 100%;
+    background-repeat: no-repeat;
+  }
+}

@@ -2,10 +2,20 @@
   "/": "pages/index.js",
   "/_app": "pages/_app.js",
   "/_document": "pages/_document.js",
+  "/_error": "pages/_error.js",
   "/about": "pages/about.js",
   "/contact": "pages/contact.js",
-  "/platform": "pages/platform.js",
-  "/portal": "pages/portal.js",
+  "/industries": "pages/industries.js",
+  "/insights": "pages/insights.js",
+  "/insights/boutique-consulting-advantage": "pages/insights/boutique-consulting-advantage.js",
+  "/insights/gartner-ai-predictions-supply-chain-impact": "pages/insights/gartner-ai-predictions-supply-chain-impact.js",
+  "/insights/gartner-magic-quandrant-2025-analysis": "pages/insights/gartner-magic-quandrant-2025-analysis.js",
+  "/insights/pure-ai-supply-chain-companies": "pages/insights/pure-ai-supply-chain-companies.js",
+  "/insights/retail-supply-chain-ai": "pages/insights/retail-supply-chain-ai.js",
+  "/insights/supply-chain-energy-risk-matrix": "pages/insights/supply-chain-energy-risk-matrix.js",
+  "/insights/technology-hype-cycles": "pages/insights/technology-hype-cycles.js",
+  "/insights/the-great-rebranding": "pages/insights/the-great-rebranding.js",
+  "/insights/zoho-competitive-analysis": "pages/insights/zoho-competitive-analysis.js",
   "/pricing": "pages/pricing.js",
-  "/use-cases": "pages/use-cases.js"
+  "/services": "pages/services.js"
 }

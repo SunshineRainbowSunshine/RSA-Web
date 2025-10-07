@@ -1,57 +1,111 @@
-import React from "react";
-import Layout from "@/layouts/Layout";
+import React from 'react';
+import Header from '../components/Header';
+import SEOHead from '../components/SEOHead';
 
-export default function PricingPage() {
+const Pricing = () => {
   return (
-    <Layout>
-      <section className="px-8 py-20 bg-white text-gray-900">
-        <h1 className="text-4xl font-bold text-center mb-6">Pricing</h1>
-        <p className="text-center max-w-2xl mx-auto text-lg text-gray-600 mb-12">
-          SCubits offers transparent, value-aligned pricing to match your supply chain ambition.
-          Annual subscriptions. Predictable usage. No guesswork.
-        </p>
-
-        <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
-          <div className="border border-gray-200 rounded-lg p-6 shadow-sm">
-            <h3 className="text-2xl font-semibold mb-2">Core</h3>
-            <p className="text-gray-600 mb-4">Perfect for small teams or pilot programs.</p>
-            <ul className="text-sm text-gray-700 space-y-2 mb-4">
-              <li>✓ Access to Vision & Good</li>
-              <li>✓ Single user environment</li>
-              <li>✓ Up to 500 prompts/month</li>
-              <li>✓ Email-based support</li>
-            </ul>
-            <div className="text-2xl font-bold mb-1">$499/mo</div>
-            <p className="text-xs text-gray-500">Billed annually</p>
+    <>
+      <SEOHead 
+        title="Pricing | RS Advisory"
+        description="Value-aligned pricing for supply chain consulting and advisory services without the excess cost of the industry standard leveraged model"
+      />
+      <Header />
+      <div className="min-h-screen bg-gray-50">
+        <div className="max-w-4xl mx-auto px-6 py-12">
+          <div className="text-center mb-12">
+            <h1 className="text-4xl font-light text-[#806699] mb-4">Pricing</h1>
+            <p className="text-xl text-gray-600">Match Your Supply Chain Ambition: Value-aligned pricing without the excess cost of the industry standard leveraged model</p>
           </div>
+          
+          <div className="grid md:grid-cols-3 gap-8">
+            <div className="bg-white rounded-lg shadow-md p-8">
+              <div className="text-sm text-purple-600 uppercase tracking-wide mb-3">Flexible</div>
+              <h2 className="text-2xl font-light text-[#806699] mb-4">Rate Card</h2>
+              <p className="text-gray-600 mb-6 leading-relaxed">
+                Perfect for small teams or pilot programs that need a jolt.
+              </p>
+              <ul className="text-sm text-gray-700 space-y-3 mb-6">
+                <li className="flex items-start">
+                  <span className="text-purple-600 mr-2">✓</span>
+                  <span>Supply Chain subject matter expertise</span>
+                </li>
+                <li className="flex items-start">
+                  <span className="text-purple-600 mr-2">✓</span>
+                  <span>Extensive technical domain experience</span>
+                </li>
+                <li className="flex items-start">
+                  <span className="text-purple-600 mr-2">✓</span>
+                  <span>Single projects and point solutions</span>
+                </li>
+                <li className="flex items-start">
+                  <span className="text-purple-600 mr-2">✓</span>
+                  <span>Email and video based support</span>
+                </li>
+              </ul>
+              <div className="text-lg font-semibold text-[#669980] mb-1">Contact Us</div>
+              <div className="text-sm text-gray-500">Hourly rates</div>
+            </div>
 
-          <div className="border-2 border-black rounded-lg p-6 shadow-md">
-            <h3 className="text-2xl font-semibold mb-2">Growth</h3>
-            <p className="text-gray-600 mb-4">Scale your planning and collaboration.</p>
-            <ul className="text-sm text-gray-700 space-y-2 mb-4">
-              <li>✓ Full access to all SCubits layers</li>
-              <li>✓ Multi-user environment</li>
-              <li>✓ Up to 2,000 prompts/month</li>
-              <li>✓ Dedicated onboarding</li>
-            </ul>
-            <div className="text-2xl font-bold mb-1">$1,299/mo</div>
-            <p className="text-xs text-gray-500">Billed annually</p>
-          </div>
+            <div className="bg-white rounded-lg shadow-md p-8">
+              <div className="text-sm text-purple-600 uppercase tracking-wide mb-3">Comprehensive</div>
+              <h2 className="text-2xl font-light text-[#806699] mb-4">Projects</h2>
+              <p className="text-gray-600 mb-6 leading-relaxed">
+                Add experience and expertise to your planning transformation.
+              </p>
+              <ul className="text-sm text-gray-700 space-y-3 mb-6">
+                <li className="flex items-start">
+                  <span className="text-purple-600 mr-2">✓</span>
+                  <span>Full life-cycle project execution</span>
+                </li>
+                <li className="flex items-start">
+                  <span className="text-purple-600 mr-2">✓</span>
+                  <span>Project management and administration</span>
+                </li>
+                <li className="flex items-start">
+                  <span className="text-purple-600 mr-2">✓</span>
+                  <span>On-site consulting and upskilling</span>
+                </li>
+                <li className="flex items-start">
+                  <span className="text-purple-600 mr-2">✓</span>
+                  <span>User onboarding and transition support</span>
+                </li>
+              </ul>
+              <div className="text-lg font-semibold text-[#669980] mb-1">Fixed Fee Services</div>
+              <div className="text-sm text-gray-500">Monthly / Milestone based fees</div>
+            </div>
 
-          <div className="border border-gray-200 rounded-lg p-6 shadow-sm">
-            <h3 className="text-2xl font-semibold mb-2">Enterprise</h3>
-            <p className="text-gray-600 mb-4">For global teams, partners, or embedded deployments.</p>
-            <ul className="text-sm text-gray-700 space-y-2 mb-4">
-              <li>✓ Unlimited users & prompts</li>
-              <li>✓ API access + white-label support</li>
-              <li>✓ Cortex configuration per brand</li>
-              <li>✓ Corp-to-corp onboarding by RS Advisory</li>
-            </ul>
-            <div className="text-xl font-bold mb-1">Custom Pricing</div>
-            <p className="text-xs text-gray-500">Let’s build the right plan together</p>
+            <div className="bg-white rounded-lg shadow-md p-8">
+              <div className="text-sm text-purple-600 uppercase tracking-wide mb-3">Enterprise</div>
+              <h2 className="text-2xl font-light text-[#806699] mb-4">Retainer</h2>
+              <p className="text-gray-600 mb-6 leading-relaxed">
+                For C-Suite executives, global leaders, and executive partners.
+              </p>
+              <ul className="text-sm text-gray-700 space-y-3 mb-6">
+                <li className="flex items-start">
+                  <span className="text-purple-600 mr-2">✓</span>
+                  <span>Bespoke services per organizational need</span>
+                </li>
+                <li className="flex items-start">
+                  <span className="text-purple-600 mr-2">✓</span>
+                  <span>Preferred access & emergency support</span>
+                </li>
+                <li className="flex items-start">
+                  <span className="text-purple-600 mr-2">✓</span>
+                  <span>Strategy and operational excellence</span>
+                </li>
+                <li className="flex items-start">
+                  <span className="text-purple-600 mr-2">✓</span>
+                  <span>Dedicated check-ins and updates</span>
+                </li>
+              </ul>
+              <div className="text-lg font-semibold text-[#669980] mb-1">Custom Pricing</div>
+              <div className="text-sm text-gray-500">Let's build the right plan together</div>
+            </div>
           </div>
         </div>
-      </section>
-    </Layout>
+      </div>
+    </>
   );
-}
+};
+
+export default Pricing;

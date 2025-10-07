@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+        http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd
+        http://www.google.com/schemas/sitemap-image/1.1
+        http://www.google.com/schemas/sitemap-image/1.1/sitemap-image.xsd">
+
+  <!-- Homepage - Highest priority -->
+  <url>
+    <loc>https://rainbowsunshine.org/</loc>
+    <lastmod>2025-09-25T10:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <!-- Add images for this page if you have them -->
+    <!--
+    <image:image>
+      <image:loc>https://rainbowsunshine.org/images/scubits-hero.jpg</image:loc>
+      <image:title>SCubits Supply Chain Intelligence Platform</image:title>
+      <image:caption>The intelligence layer for supply chain strategy</image:caption>
+    </image:image>
+    -->
+  </url>
+
+  <!-- Main product/service pages - High priority -->
+  <url>
+    <loc>https://rainbowsunshine.org/platform</loc>
+    <lastmod>2025-09-25T10:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <!-- Platform page images -->
+    <!--
+    <image:image>
+      <image:loc>https://rainbowsunshine.org/images/platform-vision.jpg</image:loc>
+      <image:title>SCubits Vision - Forecasting Module</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://rainbowsunshine.org/images/platform-good.jpg</image:loc>
+      <image:title>SCubits Good - Replenishment Module</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://rainbowsunshine.org/images/platform-cortex.jpg</image:loc>
+      <image:title>SCubits Cortex - Strategic Optimization</image:title>
+    </image:image>
+    -->
+  </url>
+
+  <url>
+    <loc>https://rainbowsunshine.org/pricing</loc>
+    <lastmod>2025-09-25T10:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://scubits.com/use-cases</loc>
+    <lastmod>2025-09-25T10:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <!-- Use case images -->
+    <!--
+    <image:image>
+      <image:loc>https://scubits.com/images/cannabis-supply-chain.jpg</image:loc>
+      <image:title>Cannabis Supply Chain Management</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://scubits.com/images/cpg-retail-planning.jpg</image:loc>
+      <image:title>CPG and Retail Planning Solutions</image:title>
+    </image:image>
+    -->
+  </url>
+
+  <!-- Company/contact pages - Medium priority -->
+  <url>
+    <loc>https://scubits.com/about</loc>
+    <lastmod>2025-09-25T10:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <!-- Team/company images -->
+    <!--
+    <image:image>
+      <image:loc>https://scubits.com/images/scubits-team.jpg</image:loc>
+      <image:title>SCubits Team - Supply Chain Experts</image:title>
+    </image:image>
+    -->
+  </url>
+
+  <url>
+    <loc>https://scubits.com/contact</loc>
+    <lastmod>2025-09-25T10:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <!-- Portal page - Lower priority (consider excluding if it requires login) -->
+  <!--
+  <url>
+    <loc>https://scubits.com/portal</loc>
+    <lastmod>2025-09-25T10:00:00+00:00</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  -->
+
+  <!-- Additional pages you might add in the future -->
+  <!--
+  <url>
+    <loc>https://scubits.com/blog</loc>
+    <lastmod>2025-09-25T10:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://scubits.com/case-studies</loc>
+    <lastmod>2025-09-25T10:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://scubits.com/resources</loc>
+    <lastmod>2025-09-25T10:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://scubits.com/privacy</loc>
+    <lastmod>2025-09-25T10:00:00+00:00</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+  <url>
+    <loc>https://scubits.com/terms</loc>
+    <lastmod>2025-09-25T10:00:00+00:00</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  -->
+
+</urlset>

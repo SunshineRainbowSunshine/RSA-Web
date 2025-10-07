@@ -1,0 +1,49 @@
+# robots.txt for rainbowsunshine.org
+# This file tells search engine crawlers which pages they can and cannot access
+
+# Allow all search engines to crawl the entire site
+User-agent: *
+Allow: /
+
+# Block access to sensitive or private areas
+Disallow: /admin/
+Disallow: /api/
+Disallow: /private/
+Disallow: /_next/
+Disallow: /node_modules/
+
+# Block specific file types if needed (uncomment if you want to use them)
+# Disallow: /*.json$
+# Disallow: /*.xml$
+# Disallow: /*.log$
+
+# Set crawl delay to be respectful to server resources (1 second)
+Crawl-delay: 1
+
+# Sitemap location - helps search engines find all your pages
+Sitemap: https://rainbowsunshine.org/sitemap.xml
+
+# Additional sitemaps if you have them (uncomment and add if needed)
+# Sitemap: https://rainbowsunshine.org/sitemap-images.xml
+# Sitemap: https://rainbowsunshine.org/sitemap-news.xml
+
+# Block specific bots if needed (uncomment if you want to block certain bots)
+# User-agent: BadBot
+# Disallow: /
+
+# Allow Google and Bing specifically (redundant but explicit)
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# Block any attempts to access WordPress-style paths (if you're not using WordPress)
+Disallow: /wp-admin/
+Disallow: /wp-content/
+Disallow: /wp-includes/
+
+# Block common hacker targets
+Disallow: /cgi-bin/
+Disallow: /.env
+Disallow: /config/
