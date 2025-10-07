@@ -1,0 +1,121 @@
+{
+  "version": 3,
+  "pages404": true,
+  "caseSensitive": false,
+  "basePath": "",
+  "redirects": [
+    {
+      "source": "/:path+/",
+      "destination": "/:path+",
+      "internal": true,
+      "statusCode": 308,
+      "regex": "^(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))/$"
+    }
+  ],
+  "headers": [],
+  "dynamicRoutes": [],
+  "staticRoutes": [
+    {
+      "page": "/",
+      "regex": "^/(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/(?:/)?$"
+    },
+    {
+      "page": "/about",
+      "regex": "^/about(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/about(?:/)?$"
+    },
+    {
+      "page": "/contact",
+      "regex": "^/contact(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/contact(?:/)?$"
+    },
+    {
+      "page": "/industries",
+      "regex": "^/industries(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/industries(?:/)?$"
+    },
+    {
+      "page": "/insights",
+      "regex": "^/insights(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/insights(?:/)?$"
+    },
+    {
+      "page": "/insights/gartner-ai-predictions-supply-chain-impact",
+      "regex": "^/insights/gartner\\-ai\\-predictions\\-supply\\-chain\\-impact(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/insights/gartner\\-ai\\-predictions\\-supply\\-chain\\-impact(?:/)?$"
+    },
+    {
+      "page": "/insights/gartner-magic-quandrant-2025-analysis",
+      "regex": "^/insights/gartner\\-magic\\-quandrant\\-2025\\-analysis(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/insights/gartner\\-magic\\-quandrant\\-2025\\-analysis(?:/)?$"
+    },
+    {
+      "page": "/insights/pure-ai-supply-chain-companies",
+      "regex": "^/insights/pure\\-ai\\-supply\\-chain\\-companies(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/insights/pure\\-ai\\-supply\\-chain\\-companies(?:/)?$"
+    },
+    {
+      "page": "/insights/retail-supply-chain-ai",
+      "regex": "^/insights/retail\\-supply\\-chain\\-ai(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/insights/retail\\-supply\\-chain\\-ai(?:/)?$"
+    },
+    {
+      "page": "/insights/supply-chain-energy-risk-matrix",
+      "regex": "^/insights/supply\\-chain\\-energy\\-risk\\-matrix(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/insights/supply\\-chain\\-energy\\-risk\\-matrix(?:/)?$"
+    },
+    {
+      "page": "/insights/the-great-rebranding",
+      "regex": "^/insights/the\\-great\\-rebranding(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/insights/the\\-great\\-rebranding(?:/)?$"
+    },
+    {
+      "page": "/insights/zoho-competitive-analysis",
+      "regex": "^/insights/zoho\\-competitive\\-analysis(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/insights/zoho\\-competitive\\-analysis(?:/)?$"
+    },
+    {
+      "page": "/pricing",
+      "regex": "^/pricing(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/pricing(?:/)?$"
+    },
+    {
+      "page": "/services",
+      "regex": "^/services(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/services(?:/)?$"
+    }
+  ],
+  "dataRoutes": [],
+  "rsc": {
+    "header": "RSC",
+    "varyHeader": "RSC, Next-Router-State-Tree, Next-Router-Prefetch, Next-Router-Segment-Prefetch",
+    "prefetchHeader": "Next-Router-Prefetch",
+    "didPostponeHeader": "x-nextjs-postponed",
+    "contentTypeHeader": "text/x-component",
+    "suffix": ".rsc",
+    "prefetchSuffix": ".prefetch.rsc",
+    "prefetchSegmentHeader": "Next-Router-Segment-Prefetch",
+    "prefetchSegmentSuffix": ".segment.rsc",
+    "prefetchSegmentDirSuffix": ".segments"
+  },
+  "rewriteHeaders": {
+    "pathHeader": "x-nextjs-rewritten-path",
+    "queryHeader": "x-nextjs-rewritten-query"
+  },
+  "rewrites": []
+}
